@@ -1,5 +1,3 @@
-## Step-by-step integration of Dictson in your libgdx
-
 1. Add the file _dictionary.json_ in the assets/data folder of your libgdx project (typically the assets folder is inside the android project)
 
 1. Edit the _dictionary.json_ file to configure the language codes that you want to support and add the key-text value pairs that you need. For example if you want to support English and Spanish languages then your _dictionary.json_ file would look like [this example dictionary.json file](https://github.com/donfuxx/dictson/blob/master/dictionary.json)
