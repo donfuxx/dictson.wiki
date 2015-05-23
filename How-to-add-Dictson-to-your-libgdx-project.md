@@ -1,5 +1,3 @@
-Dictson is a JSON-based language dictionary manager for libgdx projects. It is compatible with all plattforms that libgdx supports: android, desktop, html and ios
-
 ## Step-by-step integration of Dictson in your libgdx
 
 1. Add the file _dictionary.json_ in the assets/data folder of your libgdx project (typically the assets folder is inside the android project)
